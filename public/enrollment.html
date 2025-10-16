@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enrollment - Our Institute</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Our Institute</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="course.html">Courses</a></li>
+    </ul>
+</nav>
+
+<section id="enrollment">
+    <h1>Enrollment Form</h1>
+    <form id="enrollForm">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone:</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="course">Select Course:</label>
+        <select id="course" name="course" required>
+            <option value="">--Choose--</option>
+            <option value="sainik">Sainik</option>
+            <option value="navodaya">Navodaya</option>
+            <option value="rimc">RIMC Class 8</option>
+        </select>
+
+        <button type="submit">Enroll Now</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 Our Institute. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
